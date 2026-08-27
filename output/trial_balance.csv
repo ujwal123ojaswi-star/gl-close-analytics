@@ -1,24 +1,24 @@
 account_code,debit,credit,account_name,account_type,normal_balance,statement,is_current,department,ending_balance
-1000,38138630.55,24423719.12,Cash,Asset,Debit,BS,True,,13714911.43
-1100,30841470.6,37238630.55,Accounts Receivable,Asset,Debit,BS,True,,-6397159.95
-1200,13623165.66,11105332.36,Inventory,Asset,Debit,BS,True,,2517833.3
-1300,120000.0,193856.2,Prepaid Insurance,Asset,Debit,BS,True,,-73856.2
+1000,28973988.38,23052533.86,Cash,Asset,Debit,BS,True,,5921454.52
+1100,27363979.48,24742401.25,Accounts Receivable,Asset,Debit,BS,True,,2621578.23
+1200,13746026.04,11108153.9,Inventory,Asset,Debit,BS,True,,2637872.14
+1300,120000.0,120000.0,Prepaid Insurance,Asset,Debit,BS,True,,0.0
 1310,60000.0,0.0,Prepaid Rent,Asset,Debit,BS,True,,60000.0
 1500,1125000.0,0.0,Equipment,Asset,Debit,BS,False,,1125000.0
 1510,2500000.0,0.0,Buildings,Asset,Debit,BS,False,,2500000.0
 1590,0.0,480000.0,Accumulated Depreciation,Asset,Credit,BS,False,,480000.0
-2000,15027146.87,14809007.540000001,Accounts Payable,Liability,Credit,BS,True,,-218139.33
+2000,13655961.61,15055158.68,Accounts Payable,Liability,Credit,BS,True,,1399197.07
 2100,818830.36,875864.79,Accrued Payroll,Liability,Credit,BS,True,,57034.43
 2110,181980.18,195798.94,Accrued Utilities,Liability,Credit,BS,True,,13818.76
-2120,52000.0,175000.0,Accrued Interest Payable,Liability,Credit,BS,True,,123000.0
+2120,52000.0,166000.0,Accrued Interest Payable,Liability,Credit,BS,True,,114000.0
 2200,2509239.71,3631587.13,Deferred Revenue,Liability,Credit,BS,True,,1122347.42
-2300,1380000.0,2062000.0,Income Tax Payable,Liability,Credit,BS,True,,682000.0
+2300,1380000.0,2045000.0,Income Tax Payable,Liability,Credit,BS,True,,665000.0
 2400,0.0,800000.0,Notes Payable,Liability,Credit,BS,False,,800000.0
 3000,0.0,1750000.0,Common Stock,Equity,Credit,BS,False,,1750000.0
 3100,0.0,1880000.0,Retained Earnings,Equity,Credit,BS,False,,1880000.0
-4000,0.0,18590450.73,Product Revenue,Revenue,Credit,IS,False,,18590450.73
-4100,0.0,11008672.45,Service Revenue,Revenue,Credit,IS,False,,11008672.45
-5000,11105332.36,0.0,Cost of Goods Sold,Expense,Debit,IS,False,,11105332.36
+4000,0.0,18508882.87,Product Revenue,Revenue,Credit,IS,False,,18508882.87
+4100,0.0,10944336.32,Service Revenue,Revenue,Credit,IS,False,,10944336.32
+5000,11108153.9,0.0,Cost of Goods Sold,Expense,Debit,IS,False,,11108153.9
 6000,2336831.1,245649.09,Payroll Expense - Sales,Expense,Debit,IS,False,Sales,2091182.01
 6010,3115774.82,327532.14,Payroll Expense - Engineering,Expense,Debit,IS,False,Engineering,2788242.68
 6020,1557887.45,163766.08,Payroll Expense - G&A,Expense,Debit,IS,False,G&A,1394121.37
@@ -26,9 +26,9 @@ account_code,debit,credit,account_name,account_type,normal_balance,statement,is_
 6100,720000.0,0.0,Rent Expense,Expense,Debit,IS,False,Facilities,720000.0
 6200,360050.78,181980.18,Utilities Expense,Expense,Debit,IS,False,Facilities,178070.6
 6300,180000.0,0.0,Depreciation Expense,Expense,Debit,IS,False,Facilities,180000.0
-6400,193856.2,0.0,Insurance Expense,Expense,Debit,IS,False,G&A,193856.2
-6500,434916.14,21865.09,Marketing Expense,Expense,Debit,IS,False,Sales,413051.05
-6600,405688.08,19376.39,R&D Expense,Expense,Debit,IS,False,Engineering,386311.69
-6700,475964.07,9736.77,Office Supplies Expense,Expense,Debit,IS,False,G&A,466227.3
-6800,171000.0,4000.0,Interest Expense,Expense,Debit,IS,False,Finance,167000.0
-6900,2062000.0,0.0,Income Tax Expense,Expense,Debit,IS,False,Finance,2062000.0
+6400,157311.85,0.0,Insurance Expense,Expense,Debit,IS,False,G&A,157311.85
+6500,428640.94,21865.09,Marketing Expense,Expense,Debit,IS,False,Sales,406775.85
+6600,491586.33,19376.39,R&D Expense,Expense,Debit,IS,False,Engineering,472209.94
+6700,482319.93,9736.77,Office Supplies Expense,Expense,Debit,IS,False,G&A,472583.16
+6800,162000.0,4000.0,Interest Expense,Expense,Debit,IS,False,Finance,158000.0
+6900,2045000.0,0.0,Income Tax Expense,Expense,Debit,IS,False,Finance,2045000.0

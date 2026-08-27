@@ -1,37 +1,37 @@
 {
-  "totalDebits": 130275708.6,
-  "totalCredits": 130275708.6,
+  "totalDebits": 116411506.53,
+  "totalCredits": 116411506.53,
   "difference": 0.0,
   "balanced": true,
-  "entryCount": 5923,
-  "lineCount": 12004,
+  "entryCount": 5955,
+  "lineCount": 12068,
   "byAccount": [
     {
       "account_code": "1000",
       "account_name": "Cash",
       "account_type": "Asset",
       "normal_balance": "Debit",
-      "debit": 38138630.55,
-      "credit": 24423719.12,
-      "ending_balance": 13714911.43
+      "debit": 28973988.38,
+      "credit": 23052533.86,
+      "ending_balance": 5921454.52
     },
     {
       "account_code": "1100",
       "account_name": "Accounts Receivable",
       "account_type": "Asset",
       "normal_balance": "Debit",
-      "debit": 30841470.6,
-      "credit": 37238630.55,
-      "ending_balance": -6397159.95
+      "debit": 27363979.48,
+      "credit": 24742401.25,
+      "ending_balance": 2621578.23
     },
     {
       "account_code": "1200",
       "account_name": "Inventory",
       "account_type": "Asset",
       "normal_balance": "Debit",
-      "debit": 13623165.66,
-      "credit": 11105332.36,
-      "ending_balance": 2517833.3
+      "debit": 13746026.04,
+      "credit": 11108153.9,
+      "ending_balance": 2637872.14
     },
     {
       "account_code": "1300",
@@ -39,8 +39,8 @@
       "account_type": "Asset",
       "normal_balance": "Debit",
       "debit": 120000.0,
-      "credit": 193856.2,
-      "ending_balance": -73856.2
+      "credit": 120000.0,
+      "ending_balance": 0.0
     },
     {
       "account_code": "1310",
@@ -83,9 +83,9 @@
       "account_name": "Accounts Payable",
       "account_type": "Liability",
       "normal_balance": "Credit",
-      "debit": 15027146.87,
-      "credit": 14809007.54,
-      "ending_balance": -218139.33
+      "debit": 13655961.61,
+      "credit": 15055158.68,
+      "ending_balance": 1399197.07
     },
     {
       "account_code": "2100",
@@ -111,8 +111,8 @@
       "account_type": "Liability",
       "normal_balance": "Credit",
       "debit": 52000.0,
-      "credit": 175000.0,
-      "ending_balance": 123000.0
+      "credit": 166000.0,
+      "ending_balance": 114000.0
     },
     {
       "account_code": "2200",
@@ -129,8 +129,8 @@
       "account_type": "Liability",
       "normal_balance": "Credit",
       "debit": 1380000.0,
-      "credit": 2062000.0,
-      "ending_balance": 682000.0
+      "credit": 2045000.0,
+      "ending_balance": 665000.0
     },
     {
       "account_code": "2400",
@@ -165,8 +165,8 @@
       "account_type": "Revenue",
       "normal_balance": "Credit",
       "debit": 0.0,
-      "credit": 18590450.73,
-      "ending_balance": 18590450.73
+      "credit": 18508882.87,
+      "ending_balance": 18508882.87
     },
     {
       "account_code": "4100",
@@ -174,17 +174,17 @@
       "account_type": "Revenue",
       "normal_balance": "Credit",
       "debit": 0.0,
-      "credit": 11008672.45,
-      "ending_balance": 11008672.45
+      "credit": 10944336.32,
+      "ending_balance": 10944336.32
     },
     {
       "account_code": "5000",
       "account_name": "Cost of Goods Sold",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 11105332.36,
+      "debit": 11108153.9,
       "credit": 0.0,
-      "ending_balance": 11105332.36
+      "ending_balance": 11108153.9
     },
     {
       "account_code": "6000",
@@ -254,54 +254,54 @@
       "account_name": "Insurance Expense",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 193856.2,
+      "debit": 157311.85,
       "credit": 0.0,
-      "ending_balance": 193856.2
+      "ending_balance": 157311.85
     },
     {
       "account_code": "6500",
       "account_name": "Marketing Expense",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 434916.14,
+      "debit": 428640.94,
       "credit": 21865.09,
-      "ending_balance": 413051.05
+      "ending_balance": 406775.85
     },
     {
       "account_code": "6600",
       "account_name": "R&D Expense",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 405688.08,
+      "debit": 491586.33,
       "credit": 19376.39,
-      "ending_balance": 386311.69
+      "ending_balance": 472209.94
     },
     {
       "account_code": "6700",
       "account_name": "Office Supplies Expense",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 475964.07,
+      "debit": 482319.93,
       "credit": 9736.77,
-      "ending_balance": 466227.3
+      "ending_balance": 472583.16
     },
     {
       "account_code": "6800",
       "account_name": "Interest Expense",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 171000.0,
+      "debit": 162000.0,
       "credit": 4000.0,
-      "ending_balance": 167000.0
+      "ending_balance": 158000.0
     },
     {
       "account_code": "6900",
       "account_name": "Income Tax Expense",
       "account_type": "Expense",
       "normal_balance": "Debit",
-      "debit": 2062000.0,
+      "debit": 2045000.0,
       "credit": 0.0,
-      "ending_balance": 2062000.0
+      "ending_balance": 2045000.0
     }
   ]
 }

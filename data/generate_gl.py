@@ -336,7 +336,9 @@ for month in range(1, 13):
         amt = round(rng.uniform(60000, 240000), 2)
         term = int(random.choice([6, 12]))
         contracts.append({"amount": amt, "term": term, "start": d})
-        add_entry(d, [("1100", amt, 0), ("2200", 0, amt)],
+        # Paid upfront in cash (that's why it creates deferred revenue rather
+        # than a receivable).
+        add_entry(d, [("1000", amt, 0), ("2200", 0, amt)],
                   random.choice(PREPARERS["ar_clerks"]), "New service contract sold (deferred revenue)",
                   "Subledger-AR")
 
@@ -412,24 +414,40 @@ for d in BIZ_DAYS:
                   "Vendor invoice received", "Subledger-AP")
         ap_bill_records.append((d, amt))
 
-# Weekly AR collection batches (roughly every 5 business days, ~92% of billed AR collected in-year)
-week_starts = BIZ_DAYS[::5]
-for wk_start in week_starts:
-    window_sales = [amt for (dd, amt) in sale_records if wk_start - timedelta(days=35) <= dd <= wk_start - timedelta(days=25)]
-    if window_sales:
-        collected = round(sum(window_sales) * rng.uniform(0.85, 0.98), 2)
-        if collected > 0:
-            add_entry(wk_start, [("1000", collected, 0), ("1100", 0, collected)],
-                      random.choice(PREPARERS["ar_clerks"]), "Weekly AR collections batch", "Subledger-AR")
+# Weekly AR collection batches, bucketed into NON-OVERLAPPING 7-calendar-day
+# windows (bucketing by calendar week rather than a sliding window avoids
+# double-collecting the same underlying sales against more than one batch).
+def bucket_by_week(records, fy_start):
+    buckets = {}
+    for dd, amt in records:
+        wk = (dd - fy_start).days // 7
+        buckets.setdefault(wk, []).append(amt)
+    return buckets
 
-# Biweekly AP payment batches
-for wk_start in BIZ_DAYS[::10]:
-    window_bills = [amt for (dd, amt) in ap_bill_records if wk_start - timedelta(days=30) <= dd <= wk_start - timedelta(days=15)]
-    if window_bills:
-        paid = round(sum(window_bills) * rng.uniform(0.90, 1.0), 2)
-        if paid > 0:
-            add_entry(wk_start, [("2000", paid, 0), ("1000", 0, paid)],
-                      random.choice(PREPARERS["ap_clerks"]), "Biweekly AP payment batch", "Subledger-AP")
+
+def next_biz_day_on_or_after(target):
+    candidates = [d for d in BIZ_DAYS if d >= target]
+    return candidates[0] if candidates else BIZ_DAYS[-1]
+
+
+sales_by_week = bucket_by_week(sale_records, FY_START)
+COLLECTION_LAG_WEEKS = 4
+for wk, amounts in sorted(sales_by_week.items()):
+    collect_day = next_biz_day_on_or_after(FY_START + timedelta(weeks=wk + COLLECTION_LAG_WEEKS))
+    collected = round(sum(amounts) * rng.uniform(0.85, 0.98), 2)
+    if collected > 0:
+        add_entry(collect_day, [("1000", collected, 0), ("1100", 0, collected)],
+                  random.choice(PREPARERS["ar_clerks"]), "Weekly AR collections batch", "Subledger-AR")
+
+# AP payment batches, same non-overlapping weekly bucketing, shorter lag
+bills_by_week = bucket_by_week(ap_bill_records, FY_START)
+PAYMENT_LAG_WEEKS = 2
+for wk, amounts in sorted(bills_by_week.items()):
+    pay_day = next_biz_day_on_or_after(FY_START + timedelta(weeks=wk + PAYMENT_LAG_WEEKS))
+    paid = round(sum(amounts) * rng.uniform(0.90, 1.0), 2)
+    if paid > 0:
+        add_entry(pay_day, [("2000", paid, 0), ("1000", 0, paid)],
+                  random.choice(PREPARERS["ap_clerks"]), "Weekly AP payment batch", "Subledger-AP")
 
 print(f"Base population generated: {len(set(e['entry_id'] for e in entries))} entries, {len(entries)} lines")
 
@@ -466,7 +484,10 @@ for orig_eid in dup_source_ids:
                                   group_key=group_key, role="clone"))
 
 # --- (b) Round-dollar-biased manual adjusting entries (~52) ---------------
-ROUND_PAIRS = [("6700", "2000"), ("6600", "2000"), ("6400", "1300"),
+# All pairs credit a LIABILITY (never an asset like Prepaid Insurance) so an
+# unmatched manual-adjustment credit can never push an asset account
+# implausibly negative.
+ROUND_PAIRS = [("6700", "2000"), ("6600", "2000"), ("6400", "2000"),
                ("6900", "2300"), ("6800", "2120"), ("6500", "2000")]
 month_end_ish_days = []
 for month in range(1, 13):
@@ -488,7 +509,7 @@ for _ in range(52):
 # --- (c) Unusual-timing entries (~40): weekend dates or 11pm-5am ----------
 all_2025_days = [FY_START + timedelta(days=i) for i in range((FY_END - FY_START).days + 1)]
 weekend_days = [d for d in all_2025_days if d.weekday() >= 5]
-TIMING_PAIRS = [("6700", "2000"), ("6500", "2000"), ("6600", "2000"), ("6400", "1300")]
+TIMING_PAIRS = [("6700", "2000"), ("6500", "2000"), ("6600", "2000"), ("6400", "2000")]
 
 for i in range(40):
     pair = random.choice(TIMING_PAIRS)

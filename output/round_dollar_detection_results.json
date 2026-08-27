@@ -1,17 +1,17 @@
 {
   "manualAdjustingRoundDollarRate": 0.3977,
-  "restOfPopulationRoundDollarRate": 0.0109,
-  "lift": 36.49,
+  "restOfPopulationRoundDollarRate": 0.0108,
+  "lift": 36.69,
   "manualAdjustingCount": 352,
   "manualAdjustingRoundCount": 140,
-  "restOfPopulationCount": 11652,
+  "restOfPopulationCount": 11716,
   "restOfPopulationRoundCount": 127,
   "wholePopulationNaive": {
     "confusionMatrix": {
       "truePositives": 104,
       "falsePositives": 163,
       "falseNegatives": 0,
-      "trueNegatives": 11737
+      "trueNegatives": 11801
     },
     "precision": 0.3895,
     "recall": 1.0,

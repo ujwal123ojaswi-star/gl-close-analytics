@@ -1,19 +1,19 @@
 {
-  "currentRatio": 5.52,
-  "quickRatio": 4.1,
-  "grossMarginPct": 62.48,
-  "netMarginPct": 22.83,
-  "assetTurnover": 2.28,
-  "debtToEquity": 0.25,
+  "currentRatio": 3.33,
+  "quickRatio": 2.55,
+  "grossMarginPct": 62.29,
+  "netMarginPct": 22.36,
+  "assetTurnover": 2.05,
+  "debtToEquity": 0.41,
   "inputs": {
-    "currentAssets": 9821728.58,
-    "currentLiabilities": 1780061.28,
-    "inventory": 2517833.3,
-    "totalAssets": 12966728.58,
-    "totalLiabilities": 2580061.28,
-    "totalEquity": 10386667.3,
-    "revenue": 29599123.18,
-    "grossProfit": 18493790.82,
-    "netIncome": 6756667.3
+    "currentAssets": 11240904.89,
+    "currentLiabilities": 3371397.68,
+    "inventory": 2637872.14,
+    "totalAssets": 14385904.89,
+    "totalLiabilities": 4171397.68,
+    "totalEquity": 10214507.21,
+    "revenue": 29453219.19,
+    "grossProfit": 18345065.29,
+    "netIncome": 6584507.21
   }
 }

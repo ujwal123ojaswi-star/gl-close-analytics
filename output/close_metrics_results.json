@@ -1,15 +1,15 @@
 {
-  "totalEntries": 5923,
+  "totalEntries": 5955,
   "reversalEntries": 25,
   "pctReversalEntries": 0.42,
   "manualAdjustingEntries": 158,
-  "pctManualAdjustingEntries": 2.67,
+  "pctManualAdjustingEntries": 2.65,
   "reversalOrManualEntries": 183,
-  "pctReversalOrManualEntries": 3.09,
-  "accountsWithAtLeastOneManualEntry": 20,
+  "pctReversalOrManualEntries": 3.07,
+  "accountsWithAtLeastOneManualEntry": 19,
   "totalAccounts": 33,
-  "pctAccountsTouchedByManualEntry": 60.61,
-  "totalAnomalyFlagsAcrossAllThreeScans": 620,
+  "pctAccountsTouchedByManualEntry": 57.58,
+  "totalAnomalyFlagsAcrossAllThreeScans": 626,
   "confirmedTrueAnomaliesAcrossAllThreeScans": 236,
   "closeChecklist": [
     {
