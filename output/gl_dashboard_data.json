@@ -32,7 +32,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1100",
@@ -41,7 +41,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1200",
@@ -50,7 +50,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1300",
@@ -59,7 +59,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1310",
@@ -68,7 +68,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1500",
@@ -77,7 +77,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1510",
@@ -86,7 +86,7 @@
       "normal_balance": "Debit",
       "statement": "BS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "1590",
@@ -95,7 +95,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2000",
@@ -104,7 +104,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2100",
@@ -113,7 +113,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2110",
@@ -122,7 +122,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2120",
@@ -131,7 +131,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2200",
@@ -140,7 +140,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2300",
@@ -149,7 +149,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": true,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "2400",
@@ -158,7 +158,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "3000",
@@ -167,7 +167,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "3100",
@@ -176,7 +176,7 @@
       "normal_balance": "Credit",
       "statement": "BS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "4000",
@@ -185,7 +185,7 @@
       "normal_balance": "Credit",
       "statement": "IS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "4100",
@@ -194,7 +194,7 @@
       "normal_balance": "Credit",
       "statement": "IS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "5000",
@@ -203,7 +203,7 @@
       "normal_balance": "Debit",
       "statement": "IS",
       "is_current": false,
-      "department": NaN
+      "department": null
     },
     {
       "account_code": "6000",

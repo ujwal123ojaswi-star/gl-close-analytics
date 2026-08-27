@@ -48,9 +48,22 @@ kpis = {
     "closeChecklistCompletionPct": close["closeChecklistCompletionPct"],
 }
 
+def clean_nan(records):
+    """pandas' string dtype leaves NaN as a literal float even after
+    .where()/.fillna(None) in some pandas versions, and Python's json.dump
+    happily emits an invalid `NaN` token for it -- which breaks strict JSON
+    parsers (e.g. Vite's JSON loader for the React demo). Replace any NaN
+    float with None explicitly, record by record."""
+    for r in records:
+        for k, v in r.items():
+            if isinstance(v, float) and v != v:  # NaN != NaN
+                r[k] = None
+    return records
+
+
 dashboard = {
     "kpis": kpis,
-    "chartOfAccounts": coa.to_dict(orient="records"),
+    "chartOfAccounts": clean_nan(coa.to_dict(orient="records")),
     "trialBalance": tb,
     "benford": benford,
     "duplicateDetection": dup,
