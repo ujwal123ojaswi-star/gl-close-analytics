@@ -1,0 +1,347 @@
+{
+  "schedules": {
+    "Accrued Payroll": {
+      "accountCode": "2100",
+      "rows": [
+        {
+          "month": "2025-01",
+          "beginningBalance": 110000.0,
+          "additions": 68986.95,
+          "releases": 110000.0,
+          "endingBalance": 68986.95,
+          "glEndingBalance": 68986.95,
+          "reconciles": true
+        },
+        {
+          "month": "2025-02",
+          "beginningBalance": 68986.95,
+          "additions": 56947.01,
+          "releases": 68986.95,
+          "endingBalance": 56947.01,
+          "glEndingBalance": 56947.01,
+          "reconciles": true
+        },
+        {
+          "month": "2025-03",
+          "beginningBalance": 56947.01,
+          "additions": 62639.15,
+          "releases": 56947.01,
+          "endingBalance": 62639.15,
+          "glEndingBalance": 62639.15,
+          "reconciles": true
+        },
+        {
+          "month": "2025-04",
+          "beginningBalance": 62639.15,
+          "additions": 57384.23,
+          "releases": 62639.15,
+          "endingBalance": 57384.23,
+          "glEndingBalance": 57384.23,
+          "reconciles": true
+        },
+        {
+          "month": "2025-05",
+          "beginningBalance": 57384.23,
+          "additions": 60275.5,
+          "releases": 57384.23,
+          "endingBalance": 60275.5,
+          "glEndingBalance": 60275.5,
+          "reconciles": true
+        },
+        {
+          "month": "2025-06",
+          "beginningBalance": 60275.5,
+          "additions": 69751.56,
+          "releases": 60275.5,
+          "endingBalance": 69751.56,
+          "glEndingBalance": 69751.56,
+          "reconciles": true
+        },
+        {
+          "month": "2025-07",
+          "beginningBalance": 69751.56,
+          "additions": 70722.31,
+          "releases": 69751.56,
+          "endingBalance": 70722.31,
+          "glEndingBalance": 70722.31,
+          "reconciles": true
+        },
+        {
+          "month": "2025-08",
+          "beginningBalance": 70722.31,
+          "additions": 56436.38,
+          "releases": 70722.31,
+          "endingBalance": 56436.38,
+          "glEndingBalance": 56436.38,
+          "reconciles": true
+        },
+        {
+          "month": "2025-09",
+          "beginningBalance": 56436.38,
+          "additions": 71772.74,
+          "releases": 56436.38,
+          "endingBalance": 71772.74,
+          "glEndingBalance": 71772.74,
+          "reconciles": true
+        },
+        {
+          "month": "2025-10",
+          "beginningBalance": 71772.74,
+          "additions": 68125.84,
+          "releases": 71772.74,
+          "endingBalance": 68125.84,
+          "glEndingBalance": 68125.84,
+          "reconciles": true
+        },
+        {
+          "month": "2025-11",
+          "beginningBalance": 68125.84,
+          "additions": 65788.69,
+          "releases": 68125.84,
+          "endingBalance": 65788.69,
+          "glEndingBalance": 65788.69,
+          "reconciles": true
+        },
+        {
+          "month": "2025-12",
+          "beginningBalance": 65788.69,
+          "additions": 57034.43,
+          "releases": 65788.69,
+          "endingBalance": 57034.43,
+          "glEndingBalance": 57034.43,
+          "reconciles": true
+        }
+      ],
+      "allMonthsReconcile": true
+    },
+    "Accrued Utilities": {
+      "accountCode": "2110",
+      "rows": [
+        {
+          "month": "2025-01",
+          "beginningBalance": 16000.0,
+          "additions": 15333.61,
+          "releases": 16000.0,
+          "endingBalance": 15333.61,
+          "glEndingBalance": 15333.61,
+          "reconciles": true
+        },
+        {
+          "month": "2025-02",
+          "beginningBalance": 15333.61,
+          "additions": 17267.02,
+          "releases": 15333.61,
+          "endingBalance": 17267.02,
+          "glEndingBalance": 17267.02,
+          "reconciles": true
+        },
+        {
+          "month": "2025-03",
+          "beginningBalance": 17267.02,
+          "additions": 16136.54,
+          "releases": 17267.02,
+          "endingBalance": 16136.54,
+          "glEndingBalance": 16136.54,
+          "reconciles": true
+        },
+        {
+          "month": "2025-04",
+          "beginningBalance": 16136.54,
+          "additions": 14854.61,
+          "releases": 16136.54,
+          "endingBalance": 14854.61,
+          "glEndingBalance": 14854.61,
+          "reconciles": true
+        },
+        {
+          "month": "2025-05",
+          "beginningBalance": 14854.61,
+          "additions": 13998.88,
+          "releases": 14854.61,
+          "endingBalance": 13998.88,
+          "glEndingBalance": 13998.88,
+          "reconciles": true
+        },
+        {
+          "month": "2025-06",
+          "beginningBalance": 13998.88,
+          "additions": 13332.79,
+          "releases": 13998.88,
+          "endingBalance": 13332.79,
+          "glEndingBalance": 13332.79,
+          "reconciles": true
+        },
+        {
+          "month": "2025-07",
+          "beginningBalance": 13332.79,
+          "additions": 15314.0,
+          "releases": 13332.79,
+          "endingBalance": 15314.0,
+          "glEndingBalance": 15314.0,
+          "reconciles": true
+        },
+        {
+          "month": "2025-08",
+          "beginningBalance": 15314.0,
+          "additions": 13856.46,
+          "releases": 15314.0,
+          "endingBalance": 13856.46,
+          "glEndingBalance": 13856.46,
+          "reconciles": true
+        },
+        {
+          "month": "2025-09",
+          "beginningBalance": 13856.46,
+          "additions": 15292.74,
+          "releases": 13856.46,
+          "endingBalance": 15292.74,
+          "glEndingBalance": 15292.74,
+          "reconciles": true
+        },
+        {
+          "month": "2025-10",
+          "beginningBalance": 15292.74,
+          "additions": 14353.79,
+          "releases": 15292.74,
+          "endingBalance": 14353.79,
+          "glEndingBalance": 14353.79,
+          "reconciles": true
+        },
+        {
+          "month": "2025-11",
+          "beginningBalance": 14353.79,
+          "additions": 16239.74,
+          "releases": 14353.79,
+          "endingBalance": 16239.74,
+          "glEndingBalance": 16239.74,
+          "reconciles": true
+        },
+        {
+          "month": "2025-12",
+          "beginningBalance": 16239.74,
+          "additions": 13818.76,
+          "releases": 16239.74,
+          "endingBalance": 13818.76,
+          "glEndingBalance": 13818.76,
+          "reconciles": true
+        }
+      ],
+      "allMonthsReconcile": true
+    },
+    "Deferred Revenue": {
+      "accountCode": "2200",
+      "rows": [
+        {
+          "month": "2025-01",
+          "beginningBalance": 300000.0,
+          "additions": 121306.34,
+          "releases": 60108.86,
+          "endingBalance": 361197.48,
+          "glEndingBalance": 361197.48,
+          "reconciles": true
+        },
+        {
+          "month": "2025-02",
+          "beginningBalance": 361197.48,
+          "additions": 223690.63,
+          "releases": 78749.75,
+          "endingBalance": 506138.36,
+          "glEndingBalance": 506138.36,
+          "reconciles": true
+        },
+        {
+          "month": "2025-03",
+          "beginningBalance": 506138.36,
+          "additions": 226942.88,
+          "releases": 116573.56,
+          "endingBalance": 616507.68,
+          "glEndingBalance": 616507.68,
+          "reconciles": true
+        },
+        {
+          "month": "2025-04",
+          "beginningBalance": 616507.68,
+          "additions": 298041.67,
+          "releases": 166247.17,
+          "endingBalance": 748302.18,
+          "glEndingBalance": 748302.18,
+          "reconciles": true
+        },
+        {
+          "month": "2025-05",
+          "beginningBalance": 748302.18,
+          "additions": 562575.92,
+          "releases": 243279.75,
+          "endingBalance": 1067598.35,
+          "glEndingBalance": 1067598.35,
+          "reconciles": true
+        },
+        {
+          "month": "2025-06",
+          "beginningBalance": 1067598.35,
+          "additions": 432221.09,
+          "releases": 229298.17,
+          "endingBalance": 1270521.27,
+          "glEndingBalance": 1270521.27,
+          "reconciles": true
+        },
+        {
+          "month": "2025-07",
+          "beginningBalance": 1270521.27,
+          "additions": 199921.76,
+          "releases": 245958.32,
+          "endingBalance": 1224484.71,
+          "glEndingBalance": 1224484.71,
+          "reconciles": true
+        },
+        {
+          "month": "2025-08",
+          "beginningBalance": 1224484.71,
+          "additions": 396008.17,
+          "releases": 298627.76,
+          "endingBalance": 1321865.12,
+          "glEndingBalance": 1321865.12,
+          "reconciles": true
+        },
+        {
+          "month": "2025-09",
+          "beginningBalance": 1321865.12,
+          "additions": 146325.54,
+          "releases": 279636.98,
+          "endingBalance": 1188553.68,
+          "glEndingBalance": 1188553.68,
+          "reconciles": true
+        },
+        {
+          "month": "2025-10",
+          "beginningBalance": 1188553.68,
+          "additions": 378808.53,
+          "releases": 284580.1,
+          "endingBalance": 1282782.11,
+          "glEndingBalance": 1282782.11,
+          "reconciles": true
+        },
+        {
+          "month": "2025-11",
+          "beginningBalance": 1282782.11,
+          "additions": 132244.0,
+          "releases": 235297.93,
+          "endingBalance": 1179728.18,
+          "glEndingBalance": 1179728.18,
+          "reconciles": true
+        },
+        {
+          "month": "2025-12",
+          "beginningBalance": 1179728.18,
+          "additions": 213500.6,
+          "releases": 270881.36,
+          "endingBalance": 1122347.42,
+          "glEndingBalance": 1122347.42,
+          "reconciles": true
+        }
+      ],
+      "allMonthsReconcile": true
+    }
+  },
+  "allSchedulesFullyReconciled": true
+}

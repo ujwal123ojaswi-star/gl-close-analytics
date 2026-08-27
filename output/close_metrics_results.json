@@ -1,0 +1,53 @@
+{
+  "totalEntries": 5923,
+  "reversalEntries": 25,
+  "pctReversalEntries": 0.42,
+  "manualAdjustingEntries": 158,
+  "pctManualAdjustingEntries": 2.67,
+  "reversalOrManualEntries": 183,
+  "pctReversalOrManualEntries": 3.09,
+  "accountsWithAtLeastOneManualEntry": 20,
+  "totalAccounts": 33,
+  "pctAccountsTouchedByManualEntry": 60.61,
+  "totalAnomalyFlagsAcrossAllThreeScans": 620,
+  "confirmedTrueAnomaliesAcrossAllThreeScans": 236,
+  "closeChecklist": [
+    {
+      "task": "Trial balance balances (total debits = total credits)",
+      "complete": true
+    },
+    {
+      "task": "Accrued Payroll roll-forward reconciles to GL for all 12 months",
+      "complete": true
+    },
+    {
+      "task": "Accrued Utilities roll-forward reconciles to GL for all 12 months",
+      "complete": true
+    },
+    {
+      "task": "Deferred Revenue roll-forward reconciles to GL for all 12 months",
+      "complete": true
+    },
+    {
+      "task": "Duplicate-entry scan run and scored against ground truth",
+      "complete": true
+    },
+    {
+      "task": "Round-dollar bias scan run on Manual-Adjusting entries",
+      "complete": true
+    },
+    {
+      "task": "Unusual-timing scan run (weekend / outside business hours)",
+      "complete": true
+    },
+    {
+      "task": "Benford's Law analysis run on full population and Manual-Adjusting subset",
+      "complete": true
+    },
+    {
+      "task": "Balance Sheet balances (Assets = Liabilities + Equity)",
+      "complete": true
+    }
+  ],
+  "closeChecklistCompletionPct": 100.0
+}

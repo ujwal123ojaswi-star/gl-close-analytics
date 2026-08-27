@@ -1,0 +1,91 @@
+{
+  "incomeStatement": {
+    "productRevenue": 18590450.73,
+    "serviceRevenue": 11008672.45,
+    "totalRevenue": 29599123.18,
+    "costOfGoodsSold": 11105332.36,
+    "grossProfit": 18493790.82,
+    "grossMarginPct": 62.48,
+    "opexLines": {
+      "Payroll Expense - Sales": 2091182.01,
+      "Payroll Expense - Engineering": 2788242.68,
+      "Payroll Expense - G&A": 1394121.37,
+      "Payroll Expense - IT": 697060.62,
+      "Rent Expense": 720000.0,
+      "Utilities Expense": 178070.6,
+      "Depreciation Expense": 180000.0,
+      "Insurance Expense": 193856.2,
+      "Marketing Expense": 413051.05,
+      "R&D Expense": 386311.69,
+      "Office Supplies Expense": 466227.3
+    },
+    "totalOpex": 9508123.52,
+    "operatingIncome": 8985667.3,
+    "operatingMarginPct": 30.36,
+    "interestExpense": 167000.0,
+    "incomeTaxExpense": 2062000.0,
+    "netIncome": 6756667.3,
+    "netMarginPct": 22.83,
+    "commonSize": {
+      "costOfGoodsSoldPctOfRevenue": 37.52,
+      "grossProfitPctOfRevenue": 62.48,
+      "totalOpexPctOfRevenue": 32.12,
+      "operatingIncomePctOfRevenue": 30.36,
+      "netIncomePctOfRevenue": 22.83,
+      "Payroll Expense - SalesPctOfRevenue": 7.07,
+      "Payroll Expense - EngineeringPctOfRevenue": 9.42,
+      "Payroll Expense - G&APctOfRevenue": 4.71,
+      "Payroll Expense - ITPctOfRevenue": 2.36,
+      "Rent ExpensePctOfRevenue": 2.43,
+      "Utilities ExpensePctOfRevenue": 0.6,
+      "Depreciation ExpensePctOfRevenue": 0.61,
+      "Insurance ExpensePctOfRevenue": 0.65,
+      "Marketing ExpensePctOfRevenue": 1.4,
+      "R&D ExpensePctOfRevenue": 1.31,
+      "Office Supplies ExpensePctOfRevenue": 1.58
+    }
+  },
+  "balanceSheet": {
+    "assets": {
+      "cash": 13714911.43,
+      "accountsReceivable": -6397159.95,
+      "inventory": 2517833.3,
+      "prepaidInsurance": -73856.2,
+      "prepaidRent": 60000.0,
+      "totalCurrentAssets": 9821728.58,
+      "equipment": 1125000.0,
+      "buildings": 2500000.0,
+      "accumulatedDepreciation": 480000.0,
+      "netPPE": 3145000.0,
+      "totalAssets": 12966728.58
+    },
+    "liabilities": {
+      "accountsPayable": -218139.33,
+      "accruedPayroll": 57034.43,
+      "accruedUtilities": 13818.76,
+      "accruedInterestPayable": 123000.0,
+      "deferredRevenue": 1122347.42,
+      "incomeTaxPayable": 682000.0,
+      "totalCurrentLiabilities": 1780061.28,
+      "notesPayable": 800000.0,
+      "totalLiabilities": 2580061.28
+    },
+    "equity": {
+      "commonStock": 1750000.0,
+      "retainedEarningsOpening": 1880000.0,
+      "netIncome": 6756667.3,
+      "retainedEarningsEnding": 8636667.3,
+      "totalEquity": 10386667.3
+    },
+    "totalLiabilitiesAndEquity": 12966728.58,
+    "balances": true,
+    "commonSize": {
+      "cashPctOfAssets": 105.77,
+      "arPctOfAssets": -49.34,
+      "inventoryPctOfAssets": 19.42,
+      "netPPEPctOfAssets": 24.25,
+      "totalLiabilitiesPctOfAssets": 19.9,
+      "totalEquityPctOfAssets": 80.1
+    }
+  }
+}

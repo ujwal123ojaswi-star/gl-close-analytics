@@ -1,0 +1,34 @@
+account_code,account_name,account_type,normal_balance,statement,is_current,department
+1000,Cash,Asset,Debit,BS,True,
+1100,Accounts Receivable,Asset,Debit,BS,True,
+1200,Inventory,Asset,Debit,BS,True,
+1300,Prepaid Insurance,Asset,Debit,BS,True,
+1310,Prepaid Rent,Asset,Debit,BS,True,
+1500,Equipment,Asset,Debit,BS,False,
+1510,Buildings,Asset,Debit,BS,False,
+1590,Accumulated Depreciation,Asset,Credit,BS,False,
+2000,Accounts Payable,Liability,Credit,BS,True,
+2100,Accrued Payroll,Liability,Credit,BS,True,
+2110,Accrued Utilities,Liability,Credit,BS,True,
+2120,Accrued Interest Payable,Liability,Credit,BS,True,
+2200,Deferred Revenue,Liability,Credit,BS,True,
+2300,Income Tax Payable,Liability,Credit,BS,True,
+2400,Notes Payable,Liability,Credit,BS,False,
+3000,Common Stock,Equity,Credit,BS,False,
+3100,Retained Earnings,Equity,Credit,BS,False,
+4000,Product Revenue,Revenue,Credit,IS,False,
+4100,Service Revenue,Revenue,Credit,IS,False,
+5000,Cost of Goods Sold,Expense,Debit,IS,False,
+6000,Payroll Expense - Sales,Expense,Debit,IS,False,Sales
+6010,Payroll Expense - Engineering,Expense,Debit,IS,False,Engineering
+6020,Payroll Expense - G&A,Expense,Debit,IS,False,G&A
+6030,Payroll Expense - IT,Expense,Debit,IS,False,IT
+6100,Rent Expense,Expense,Debit,IS,False,Facilities
+6200,Utilities Expense,Expense,Debit,IS,False,Facilities
+6300,Depreciation Expense,Expense,Debit,IS,False,Facilities
+6400,Insurance Expense,Expense,Debit,IS,False,G&A
+6500,Marketing Expense,Expense,Debit,IS,False,Sales
+6600,R&D Expense,Expense,Debit,IS,False,Engineering
+6700,Office Supplies Expense,Expense,Debit,IS,False,G&A
+6800,Interest Expense,Expense,Debit,IS,False,Finance
+6900,Income Tax Expense,Expense,Debit,IS,False,Finance
